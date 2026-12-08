@@ -31,7 +31,7 @@ modify the **Administrators** group.
     **Users**.
 
 ![Local groups in Computer
-Management](images/01-local-users-and-groups.png)
+Management](01-local-users-and-groups.png)
 
 ### 2. Review Administrators group membership
 
@@ -44,7 +44,7 @@ Members of the Administrators group have elevated administrative
 permissions on the computer or, in a domain environment, the relevant
 computer/domain context.
 
-![Administrators group members](images/02-administrators-members.png)
+![Administrators group members](02-administrators-members.png)
 
 ### 3. Identify the access-denied error
 
@@ -55,7 +55,7 @@ membership, Windows displayed:
 > group Administrators on computer HR-PC01: Access is denied.
 
 ![Access denied while saving group
-properties](images/03-access-denied.png)
+properties](03-access-denied.png)
 
 This screenshot documents the failed save operation. It does not, by
 itself, establish the exact cause of the denial.
